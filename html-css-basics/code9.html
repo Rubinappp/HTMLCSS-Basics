@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html entities</title>
+</head>
+<body>
+    <div class="charecter">
+        <p> this is my  paragraph </p>
+    </div>
+    
+    <div class="charecter">
+        <p> this is my paragraph <p></p> <!--<p> wont be printed in here-->
+    </div>
+    
+    
+    <div class="charecter">
+        <p> this is my paragraph &lt;p&gt;</p> <!--<p> will be printed in here-->
+    </div>
+    <div class="charecter">
+        <p> this is my paragraph &COPY;;</p>
+        <p> this is my paragraph &#8203;yess it is</p> <!--help in sending empty messages on website-->
+     
+        <p> this is my                         paragraph </p> <!--space wont be printed by default it is ngelected -->
+        <p> this is my paragraph &pound;</p> 
+    </div>
+    
+   <div class="charecter">
+        <p> this is my &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;paragraph </p> <!--nbsp is non breaking space-->
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Practice side bar</title>
+</head>
+<body style="height:3000px;
+padding-top:30px;
+padding-left:50px;">
+   
+
+    
+     <div 
+    style="background-color:lightslategray;
+    height:25px;
+    position:fixed;
+    top:0px;
+    left:0px;
+    right:0px;
+    z-index:1;
+    ">header</div>
+
+<!-- position absolute -->
+<div style="background-color: red;
+color:white;
+position:absolute;
+left:70px;">
+    absolute
+</div>
+
+<!-- here is hidden since z value of header is greater than z value of here whnich is 0 by defualt -->
+<div style="background-color: red;
+color:white;
+position:absolute;
+top:2px;
+left:150px;">
+    here
+</div>
+
+<!-- position:static... by default -->
+
+    <div style="background-color:lightblue;
+    height:200px;
+    width:200px;
+    position:static;"> div1</div>
+
+    <div style="background-color: lightpink;
+    height:200px;
+    width:200px;">div2</div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Practice</title>
+</head>
+<body>
+    <div style=
+    "display:grid;
+    grid-template-columns: 100px 100px;">
+        <div style="background-color:lightblue">div1</div>
+        <div style="background-color: antiquewhite;">div2</div>
+    </div>
+
+    <!-- lets just copy above one in the below and add text inside one-->
+
+    <div style=
+    "display:grid;
+    grid-template-columns: 100px 100px;
+    margin-top:5px;">
+        <div style="background-color:lightblue">div1</div>
+        <div style="background-color: antiquewhite;"> div2<p>text</p></div>
+    </div>
+
+    <!-- we can see another div aligns itself with respect to another one -->
+
+
+
+    <!-- ................................................................. -->
+
+
+    
+    <!-- lets copy again ......
+      but lets introduce more div -->
+    
+    <div style=
+    "display:grid;
+    grid-template-columns: 100px 100px;
+    margin-top:4px;">
+        <div style="background-color:lightblue">div1</div>
+        <div style="background-color: antiquewhite;"> div2<p>text</p></div>
+        <div style="background-color:lightblue">div1</div>
+    </div>
+
+    <!-- here we can see that div isnot placed in right side
+      rather it  wrap around and create new rows.
+      it is because grid template columns has only 2 width . -->
+   
+</body>
+</html>

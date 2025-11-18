@@ -1,0 +1,182 @@
+<!-- practice_10 into grid format -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        p {
+            margin-top: 0;
+            margin-bottom: 0;
+            font-family: Roboto;
+        }
+
+        .grid-animal {
+            display: grid;
+            grid-template-columns: 152px 152px 152px;
+            column-gap: 10px;
+           
+        }
+
+        .animal {
+         
+            box-shadow: 0px 0px 6px rgb(39, 3, 3, 0.3);
+
+        }
+
+        .cat {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            object-position: center;
+            margin-bottom:5px;
+        }
+
+        .name {
+            margin-bottom: 4px;
+            font-size: 16px;
+            font-weight: bold;
+        
+
+        }
+        .info{
+            margin-left:8px;
+        }
+
+        .friends-number {
+            display: grid;
+            grid-template-columns: 25px 1fr;
+            column-gap: 2px;
+
+            align-items:center;
+            
+            margin-bottom: 10px;
+
+
+        }
+
+        .profile-picture {
+            width: 25px;
+            height: 25px;
+            object-fit: cover;
+            border-radius: 50%;
+            
+         
+
+
+        }
+
+        .stats {
+
+            font-size: 14px;
+
+        }
+
+
+
+        button {
+            background-color: rgb(24, 119, 242);
+            color: white;
+            border: none;
+            padding-top: 7px;
+            padding-bottom: 7px;
+            padding-left: 17px;
+            padding-right: 17px;
+            border-radius: 4px;
+            font-size: 15px;
+
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="grid-animal">
+        <div class="animal">
+
+            <img class="cat" src="2practice10-pictures/cat.jpg" alt="">
+
+    <div class="info">
+            <div class="name">
+                <p>Oliver</p>
+            </div>
+            <div class="friends-number">
+
+                <img class="profile-picture" src="2practice10-pictures/dog2.jpg" alt="">
+
+
+                <p class="stats">2 mutual friends</p>
+
+
+            </div>
+
+
+            <button>Add Friend</button>
+        </div>
+
+
+        </div>
+
+
+
+        <div class="animal">
+
+            <img class="cat" src="2practice10-pictures/cat2.jpg" alt="">
+
+            <div class="info">
+            <div class="name">
+                <p>Mimi</p>
+            </div>
+            <div class="friends-number">
+
+                <img class="profile-picture" src="2practice10-pictures/dog2.jpg" alt="">
+
+
+                <p class="stats">3 mutual friends</p>
+
+
+            </div>
+
+
+            <button>Add Friend</button>
+            </div>
+
+
+
+
+        </div>
+        <div class="animal">
+
+            <img class="cat" src="2practice10-pictures/dog.jpg" alt="">
+
+            <div class="info">
+            <div class="name">
+                <p>Rex</p>
+            </div>
+            <div class="friends-number">
+
+                <img class="profile-picture" src="2practice10-pictures/dog2.jpg" alt="">
+                <p class="stats">4 mutual friends</p>
+
+
+            </div>
+
+
+            <button>Add Friend</button>
+</div>
+
+
+
+        </div>
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>height,width,border</title>
+    <style>
+        #firstPara{
+            background-color: red ;
+             height: 150px;         /*height and width are for background color not for paragaph*/
+             width:100px;
+             border:solid 10px black;      /*width color and style in same line*/
+             
+             
+             /* border-style: solid;
+             border-width: 10px;
+             border-color: black; */
+             border-radius: 10px;   /*it makes border quite round in shape*/
+          
+        }
+     
+        #secondPara{
+            background-color: red ;
+             height: 150px;         /*height and width are for background color not for paragaph*/
+             width:100px;
+           border-left: 2em solid black ;
+           border-right: 1em solid purple;
+           border-bottom: 1.5em solid gray;
+           border-top: 2.5em solid rgb(128, 200, 20);
+           border-top-left-radius: 20px;
+           border-top-right-radius: 10px;
+           border-bottom-left-radius: 100px;
+             
+             
+          
+        }
+        #thirdPara{
+            height:500px;
+            width:100px;
+            border:3px solid red;
+            /* here picture we kept is repeated number of times*/
+            background-image: url('https://www.codewithharry.com/_next/image/?url=%2Fimg%2Flogo-blue.png&w=48&q=75');
+           /*we can write repeat-x and repeat- y if we want to 
+            repeat in horizontal or vertical eg:background-repeat: repeat-x; */
+       background-repeat: no-repeat;
+         /*background position: x y;
+        background-position:  center center; 
+        background-position: 12px 13px; 
+        background-position: center top;
+        background-position:  top top; */
+       background-position: center left;
+        }
+   </style>
+</head>
+<body>
+    <h3>this is heading</h3>
+    <p id="firstPara">we are writing paragraph</p>
+    <p id="secondPara">we are writing paragraph</p>
+    <p id="thirdPara">we are writing paragraph</p>
+    
+</body>
+</html>

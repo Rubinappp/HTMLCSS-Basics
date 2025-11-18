@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>before and after pseudo selector</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2&family=Noto+Sans+Mono:wght@500&family=Tilt+Prism&display=swap" rel="stylesheet">
+    <style>
+        header{
+             display:flex;/* by default chai flex direction is row */
+             flex-direction:column; 
+        }
+        body{
+             margin:0;
+            padding:0;
+
+            background-color:black;
+            color:white;
+            background: url('https://images.unsplash.com/5/unsplash-kitsune-4.jpg?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=bc01c83c3da0425e9baa6c7a9204af811600*900')no-repeat center center/cover;
+
+
+        }
+        .navigation{
+            font-size:20px;
+             display:flex; 
+             font-family: 'Tilt Prism', cursive;
+        }
+        li{
+            list-style:none;
+            padding:223px 23px;
+        }
+        section{
+            height:344px;
+     
+            margin: 3px 12px;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content: center; // 
+
+        }
+        /* before section insert hunxa lekheko kura*/
+        section:before{
+            content:"this is my content";
+        }
+
+
+            p{
+                text-align:center;
+            }
+        
+    </style>
+  
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="navigation">
+                <li class="item">Home</li>
+                <li class="item">About</li>
+                <li class="item">Services</li>
+                <li class="item">item</li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h3>welcome to coding world</h3>
+        <p>Lorem ipsum dolor sit. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Incidunt porro quam excepturi facilis, temporibus voluptatibus sed ad omnis aperiam iste dolore laborum non est dolorem, pariatur laboriosam soluta veritatis corrupti quaerat saepe labore nobis!</p>
+    </section>
+    <hr>
+</body>
+</html>

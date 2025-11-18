@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Practice</title>
+</head>
+<body>
+    <div style=
+    "display:grid;
+    grid-template-columns: 100px 100px;">
+        <div style="background-color:lightblue">div1</div>
+        <div style="background-color: antiquewhite;"> div2<p>text</p></div>
+    </div>
+
+    <!-- lets just copy above one in the below -->
+
+    <div style=
+    "display:grid;
+    grid-template-columns: 100px 100px;
+    margin-top:5px;">
+        <div style="background-color:lightblue">100px</div>
+        <div style="background-color: rgb(233, 64, 129);"> 100px<p>text</p></div>
+        <div style="background-color:rgb(230, 173, 173)">div1</div>
+    </div>
+
+    <!-- lets change the grid template width to fr which mean free space -->
+  <!-- takes up remaning amount of space number 1 means relatively how much of the remaning space columns gets -->
+   
+ <div style=
+    "display:grid;
+    grid-template-columns: 100px 1fr; 
+    margin-top:5px;">
+        <div style="background-color:lightblue">100px</div>
+        <div style="background-color: antiquewhite;"> 1 fr</div>
+ </div>
+
+ <!-- both 1 fr gets equal amount of remaining space -->
+ 
+    <div style=
+    "display:grid;
+    grid-template-columns: 100px 1fr 1fr; 
+    margin-top:5px;">
+        <div style="background-color:lightblue">100px</div>  
+        <div style="background-color: antiquewhite;"> 1 fr</div>
+        <div style="background-color:lightblue">1 fr</div>
+    
+
+ <!--  2 fr= 2/3rd of remaining space 
+       1 fr=1/3rd of remaining space 
+       2 fr width is twice the 1 fr
+  -->
+    </div>
+    <div style=
+    "display:grid;
+    grid-template-columns: 100px 1fr 2fr; 
+    margin-top:5px;">
+        <div style="background-color:lightblue">100px</div>  
+        <div style="background-color: antiquewhite;"> 1 fr</div>
+        <div style="background-color:lightblue">2 fr</div>
+    
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>more on selectorst</title>
+    <style>
+        h1 {
+            background-color: red;
+            border: 2px solid black;
+            color: black;
+            font-weight: bold;
+        }
+
+        /* div ko vitra ko jun pani p harumaa sabai property lagu hunxa but div ko bahira ko maa hudaina */
+        /* div p{
+            color:yellow;
+            background-color:green;
+            font-weight:normal;
+
+        }  */
+        /*div ko vitra ko li ko vitra ko p maa matra lagu hunxa*/
+        /* div li p{
+            background-color:blue;
+            
+        }  */
+        /* div ko child p vayo vaney matra effect hunxa natra hudaina */
+        div>p {
+            color: rgba(255, 0, 166, 0.438);
+            background-color: rgba(128, 0, 2, 0.305);
+            font-weight: bold;
+
+        }
+
+        /*p ko agadi ko sibling div vayo vaney lagu hunxa. if p is next sibling of div ...div paxi lekheko euta p maa matra lagu hunxa cause right after div euta matra sibling maa affect hunxa*/
+        div+p {
+            background-color: maroon;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1>this is more on selectors</h1>
+    <div class="container">
+        <div class="row">
+            <ul>
+                <li>yesma chai div li p ko effect hudaina kinaki yesma p xaina</li>
+                <li class="item">
+                    <p>this is p1 inside l </p>
+                </li>
+                <p> div>p it wont work because this p is not child of div. it is child of ul</p>
+            </ul>
+            <p>this is a paragraph</p>
+        </div>
+        <p>this is another paragraph</p>
+    </div>
+    <p>this is outer most paragraph</p>
+    <p>this is second outer paragraph</p>
+</body>
+
+</html>

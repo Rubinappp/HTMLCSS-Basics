@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Practice side bar</title>
+</head>
+
+<body style="height:3000px;
+padding-left:50px;">
+
+<!-- position: absolute is inside position: fixed 
+ irrespective of the position of side bar(fixed element) top/left/right/bottom works -->
+
+    <div style="background-color: beige;
+ 
+   width:100px;
+   position:fixed;
+   left:0;
+   top:0px;;
+   bottom:0;">
+        sidbar
+
+        <div style="background-color: red;
+color:white;
+position:absolute;
+top:0px;
+right:0;">
+            X
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>

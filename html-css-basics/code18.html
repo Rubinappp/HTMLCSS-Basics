@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alignment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prosto+One&display=swap" rel="stylesheet">
+
+<style>
+    *{
+        box-sizing: border-box;  
+
+    }
+    body{
+        font-family: 'Prosto One', cursive;
+    }
+
+    .container{
+        background-color: beige;
+       
+
+        width:900px;
+        border:3px solid powderblue;
+        margin:33px auto;       /*auto keeps left/right equal resulting center*/
+        
+    }
+    .item{
+        border:12px solid burlywood;
+        margin:12px 3px;
+        padding:12px 3px;
+        background-color: rgb(102, 160, 103);
+
+    }
+    #fruits{
+        float:left;
+     
+        width:48%;
+ 
+    }
+    
+    #computer{ 
+        float:right;
+    
+        width:48%;
+     
+
+    }
+    #stationery{ 
+        /* float:left; */
+        /* clear :left; */
+        clear:both;
+        width:100%;
+
+    } 
+    p,h3{
+        text-align: center; /*left,right,justify*/
+    }
+    h1{
+     margin:auto;      /*we can write text allign to keep it in center*/
+     width:455px;
+     padding-top:30px;
+     /* border:2px solid red; */
+    }
+    .class{
+        background-color: burlywood;
+        border:4px solid black;
+        width :250px;
+       height:150px; 
+      padding:auto;
+    }
+</style>
+
+  
+</head>
+<body>
+    
+<div>
+    <p  class="class">  lrem4
+      sit amet consectetur. ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis, debitis.</p>
+</div>
+
+    <div class="container">
+        <h1>welcome to my store</h1>
+        <div id="fruits" class="item">
+    <h3>fruits</h3>
+<p id="fruitspara" class="para">Lorem,Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, nemo! ipsum dolor sit amet Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit, aliquam! consectetur adipisicing elit. Voluptatem, expedita.</p>
+    </div>
+
+       <div id="computer" class="item">
+        <h3>computer</h3>
+        <p id="computerpara" class="para">Lorem,Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, quae. ipsum Lorem ilorem10
+            psum dolor sit, amet consectetur adipisicing elit. Fugiat, dicta.dolor Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eaque laboriosam totam aliquam magnam ad quidem dolor alias porro possimus fugiat! sit amet consectetur adipisicing elit. Voluptatem, expedita.</p>
+        </div>
+
+        <div id="stationery" class="item">
+        <h3>stationery</h3>
+         <p id="stationpara" class="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, expedita.</p>
+       </div>
+
+        <div id="stationery" class="item">
+        <h3>stationery</h3>
+        <p id="para" class="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, expedita.</p>
+        </div>
+</div>
+    
+</body>
+</html>

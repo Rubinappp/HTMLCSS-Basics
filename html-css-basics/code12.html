@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css selector</title>
+   
+    <style>
+        p{
+            border: 2px solid red; /*element selector*/
+        }
+        p{color:rgb(234, 127, 255)} /*element selector*/
+   
+        #redElement{color:red} /*id selector*/
+        .blueElement{color:blue}   /*class selector*/
+        .backgreen{background-color:green}
+
+        footer,span{color:blueviolet;  /*grouping selector*/
+            background-color: bisque;
+                   }
+        
+    
+    </style>
+</head>
+<body>
+    <h3>
+        css selector
+    </h3>
+    <p>this is a simple paragraph to demonstrate css selector</p>
+    <p>this is another simple paragraph to demonstrate css selector</p>
+    <div>                 
+        <p>this is yet a simple paragraph to demonstrate css selector</p>
+    </div>
+    
+    <p id="redElement">this is also my simple paragraph to demonstrate css selector</p>
+    <p class="blueElement backgreen">this is also my simple paragraph to demonstrate css selector</p>
+<!-- here we can put numbers of class name for same paragraph -->
+<span>this is span</span>
+<footer>this is footer</footer>
+    
+</body>
+</html>

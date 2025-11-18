@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudoselector and designing</title>
+    <style>
+        *{
+        box-sizing:border box;
+        }
+        .container{
+            background-color: burlywood;
+            border:3px solid black;
+             padding:34px;
+             width:666px;  
+             margin:34px auto;
+        }
+        a{
+            text-decoration:none;  /* underline in hyperlink gets removed*/
+        }
+        
+        /* pseudoselector */
+        /* .btn:hover{
+                color:black;            
+                border:black;
+                background-color:red;
+        }here btn hoverwill overight a hover */
+        a:hover{
+            color:blue;
+            background-color: aliceblue;
+            border:2px solid black; 
+        }
+        a:visited{
+           color:red;
+           background-color: pink;
+           /*visit garisakepxi huney color*/
+        }
+        a:active{
+            background-color:green;  
+            /*thichepaxi aauney color*/
+        }
+        
+       
+      /*btn lai link jastai banauna khojeko */
+         .btn {
+             font-family:cursive;
+            background-color:aquamarine;    
+            padding:6px;
+            border:none;
+            font-size:13px;
+            cursor:pointer;
+            border-radius: 4px;
+            }
+              
+              
+            } 
+
+    </style>
+</head>
+<body>
+ <div class="container" id="cont1">
+    <h3>this is my heading</h3>
+    <p>Lorem, ipsum dolor.lorem5
+        Lorem, lorem3"
+    </p>
+    <a href="https://twitter.com" class="btn">Read more</a>
+    <button class="btn">contact us</button>
+ 
+
+ </div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+    <!-- flexbox is cssproperty -->
+    <style>
+        .container{
+            height:544px;
+            width:100%;
+            border:2px solid black;
+            /* initializing container as a flex box */
+            display:flex;
+            /* flex property for flex container */
+
+            flex-direction:row; /*it is default */
+         /* flex-direction:row-reverse; 
+         flex-direction:column;
+         flex-direction:column-reverse;  */
+
+         /*here row reverse right side bata content fill hunxa
+         column vanyo vaney column maa aauxa
+         column reverse tala bata fill upo hudai janxa*/
+            
+         flex-wrap:wrap;/*for responsive*/
+         flex-wrap:wrap-reverse;/*wrap ulto gari hunxa responsive banauda*/
+         flex-flow: row wrap;/* shorthand for wrap ra direction*/
+         justify-content:center; /*center maa rakhna ko lagi*/
+         justify-content:space-between;/*creates space between two boxes not in left and right or we can simplky say end */
+        
+        justify-content:space-evenly;/*start ra end + bich maa equal space dinxa */
+    justify-content :space-around;/*each individual block ko right ra left maa equal space lerauxa jasle garda bich ko space thulo hunxa*/
+    align-items:center;/*vertically center*/
+    align-items:center;/*vertically center*/
+    align-items:flex-start;/*mathi center*/
+    align-items:flex-end;/*tala center*/
+    align-items:stretch;/*vertically evenly space*/
+
+}
+        .item{
+            background-color:tomato;
+            border:2px solid black;
+            margin:10px;
+            padding:2px;
+            width:200px;
+            height:200px;
+
+        }
+        #item-1{
+            /* flex property for flex item */
+       order: 2;/*jasko order badi hunxa tyo last maa janxa*/
+        }
+        #item-2{
+            order:5;
+            flex-grow:3;/*3 times box ley space linxa aru box vanda responsive badaudai gayo vaney*/
+        
+       
+       flex-shrink:2;/*2 times ley shrink hunxa*/
+       /* when flex direction is set to row flex basis will control width and when flex direction is set to column it will control height */
+       flex-basis:160px;
+        }
+        #item-3{
+            flex:2 2 344px; /*grow srink basis*/
+            align-self:flex-end; /*container end maa box janxa*/
+        align-self:flex-start;/*start rakhxa*/
+    align-self:center;/*center maa align garxa*/
+}
+    </style>
+</head>
+<body>
+    <!-- display:flex creates flex box -->
+    <h1>this is felxbox</h1>
+   <div class="container">
+    <div class="item" id="item-1">first box</div>
+    <div class="item" id="item-2">second box</div>
+    <div class="item" id="item-3">third box</div>
+    <div class="item" id="item-4">fourth box</div>
+    <div class="item" id="item-5">fifth box</div>
+    <div class="item" id="item-6">sixth box</div>
+    </div>
+ 
+</body>
+</html>                             

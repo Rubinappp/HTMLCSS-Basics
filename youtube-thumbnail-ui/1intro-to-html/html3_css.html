@@ -1,0 +1,107 @@
+<!-- css= style websheets,  -->
+<!-- change the appearance of html element -->
+<!-- css selector= it tells the computer which elements we are targetting -->
+<!-- css property tells what we are changing :css value tells the computer what we are changing property to -->
+
+<!-- pixels are common unit of measurement in digital world....image size, videosize ,screen size are measured in pixel -->
+
+<!-- general technique
+create element with html 
+style with css on by one -->
+
+
+
+<style>
+    .subscribe{
+    background-color:rgb(200, 0, 0);
+    color:white;
+
+    /* button will have border so we set border property to none*/
+     border:none;
+
+     height:36px;
+     width:105px;
+
+     /* by default border will be pointed so we change border radius
+     higher the radius more rounded */
+     border-radius:2px;
+
+     /* to get a hand pointing cursor hand */
+     cursor:pointer;
+
+     margin-right:8px;
+
+   /* takes two values transition over 1 second. it is used in here for those hover opacity */
+    transition:opacity 0.15s; /* (transition smooth banauna)*/
+} 
+
+
+ /* changes the style when we hover (:hover) is called pseudo class*/
+ .subscribe:hover{
+   opacity:0.8;      /*tells us how see through html element is.... takes value between 0 and 1 */
+                     /* try from 1 to 0 as we decrease element starts to fade 0=compltely ttansparent*/
+                    }
+
+
+/* changes style when clicked */
+.subscribe:active{
+    opacity:0.5;
+}
+
+ .join{
+    background-color:white;
+    color:rgb(9, 43, 196);
+    height:36px;
+    width:62px;
+    /* border-style:solid;
+    border-color:blue;
+    border-width:1px; */
+    border:solid rgb(9, 43, 196) 1px;
+    border-radius:2px;
+
+    /* margin space  around element */
+    cursor:pointer;
+    margin-right:8px;
+
+     transition:background-color 0.15s,color 0.15s; /*changes background color and text color smoothly over  */
+}
+.join:hover{
+    background-color:rgb(9, 43, 196);
+    color:white;
+}
+.join:active{
+    opacity:0.5;
+    
+}
+/* to make transition smooth during fade out by opacity use transition property in that class elements  */
+
+ .tweet{
+    background-color:rgb(2, 137, 255);
+    color:white;
+    border:none;
+    height:36px;
+    width:74px;
+    border-radius:18px;   /* half of height or width */
+    /* font bold */
+    font-weight:bold;
+    font-size:15px;
+    cursor:pointer;
+    transition:box-shodow 0.15s;
+    
+ /* rgba same as rgb but have a that means opcaity value how see through color is
+  ...... to make it more relaistic shadow we are using rgba*/
+ }
+ .tweet:hover{
+    box-shadow:5px 5px 10px rgba(0,0,0,0.15) ; /*(right/left,up/down,blur,color)*/
+ }
+</style>
+
+<button class="subscribe">
+    SUBSCRIBE
+</button >
+<button class="join">
+    JOIN
+</button>
+<button class="Tweet">
+    Tweet
+</button>

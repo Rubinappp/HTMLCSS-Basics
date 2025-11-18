@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>box model</title>
+    <style>
+        *{
+            box-sizing: border-box;  /*its  universal applied on every content unless overight using style*/
+            margin:0;
+            padding:0;
+
+        }
+        .container{
+            background-color: #e8f5e9;
+            border: 3px solid red;
+            /* we can set padding/margin left ,right, top bottom
+               padding: 90px;
+               margin:4px;   
+               padding-left: 100px;
+               padding-bottom: 20px;
+               margin-left: 100px;
+               margin-top: 20px; 
+               margin-bottom: 20px; */
+
+             /* padding:20px 30px 40px 10px;  (top right  bottom left)
+             margin:20px 30px 40px 10px;  (op right  bottom left) */
+
+             /* padding:y(top/bottom) x(right/left); */
+             /* margin:y(top/bottom) x(right/left); */
+             margin:20px 30px ;
+             padding:10px 30px;
+             border-radius: 23px;
+             width:500px;
+             box-sizing: border-box;
+            
+
+             
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>this is my heading</h3>
+      <p id="first">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, debitis.</p>
+    </div>
+    
+    <div class="container">
+        <h3>this is my heading</h3>
+      <p id="first">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, debitis.</p>
+    </div>
+    
+    <div class="container">
+        <h3>this is my heading</h3>
+      <p id="first">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, debitis.</p>
+    </div>
+    
+    <div class="container">
+        <h3>this is my heading</h3>
+      <p id="first">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, debitis.</p>
+    </div>
+    
+</body>
+</html>

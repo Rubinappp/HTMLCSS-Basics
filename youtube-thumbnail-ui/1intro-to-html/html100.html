@@ -1,0 +1,51 @@
+<?php
+// Define the multidimensional array Product
+$Product = array(
+    array("pcode" => "P001", "pname" => "Product 1", "price" => 100),
+    array("pcode" => "P002", "pname" => "Product 2", "price" => 200),
+    array("pcode" => "P003", "pname" => "Product 3", "price" => 300)
+);
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Table</title>
+    <style>
+        table {
+            width: 50%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+        }
+      
+    </style>
+</head>
+<body>
+
+<h2>Product Table</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>PCode</th>
+            <th>PName</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        <?php foreach ($Product as $item): ?>
+        <tr>
+            <td><?php echo $item["pcode"]; ?></td>
+            <td><?php echo $item["pname"]; ?></td>
+            <td><?php echo $item["price"]; ?></td>
+        </tr>
+        <?php endforeach; ?>
+    </tbody>
+</table>
+
+</body>
+</html>
